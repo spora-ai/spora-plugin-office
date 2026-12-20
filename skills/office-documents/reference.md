@@ -76,10 +76,11 @@ its own, with no theme behind it: `:style[teal]{color=00B4D8}`.
 | `strike` | the strike: `true` or `false` |
 | `highlight` | a colour behind the word |
 
-A label is plain text, so a complete Markdown construct inside one is not
-honoured, and such a label is written out as its own source text. A bare `*`
-or `_` is not Markdown, so `2 * 3` and `snake_case` are ordinary text. A name
-the theme does not define is written out as its own source text too.
+A label is inline Markdown. `:brand[**Bakery**]` draws the word in bold
+and in the brand style. A bare `*` or `_` is ordinary text, as in
+`2 * 3` and `snake_case`. Inline directives require brackets with
+commonmark-generic-directives 0.5. A name the theme does not define is written out as its
+own source text too.
 
 ## The theme's own file
 

@@ -241,9 +241,11 @@ its own, with no theme behind it: `:style[teal]{color=00B4D8}`.
 | `strike` | the strike: `true` or `false` |
 | `highlight` | a colour behind the word — **refused by name in this half** |
 
-A label is plain text, and a label holding Markdown is refused. A name the
-theme does not define is refused, with a message naming the alternative — write
-it in the theme's `textStyles:` section, or write the word in plain text.
+A label is inline Markdown. `:brand[**Bakery**]` draws the word in bold and
+in the brand style. Inline directives require brackets with
+commonmark-generic-directives 0.5. A name the theme does not define is refused, with a
+message naming the alternative. Write it in the theme's `textStyles:` section,
+or write the word in plain text.
 
 ## The theme's own file
 

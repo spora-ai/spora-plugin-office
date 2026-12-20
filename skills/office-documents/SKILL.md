@@ -261,11 +261,11 @@ style: `:brand[Bakery]{color=FF0000}` is that word in red. The reserved name
 `style` writes a word in a style of its own, with no theme behind it —
 `:style[teal]{color=00B4D8}`.
 
-A label is plain text, so a complete Markdown construct inside one —
-`**text**`, `` `code` ``, `[text](url)` — is not honoured, and such a label is
-written out as its own source text: the document carries `:brand[**Bakery**]`.
-A bare `*` or `_` is not Markdown, so `2 * 3` and `snake_case` are ordinary
-text, drawn in the style as it stands.
+A label is inline Markdown. For example, `:brand[**Bakery**]` draws
+“Bakery” in the brand style and in bold. Code spans and links can also appear
+in labels. A bare `*` or `_` is ordinary text, as in `2 * 3` and
+`snake_case`. With commonmark-generic-directives 0.5, inline directives require
+brackets, so `:D` stays in the text.
 
 A name the theme does not define is written out as its own source text too, so
 the sentence still reads as the sentence that was written.
@@ -297,7 +297,7 @@ the `.rtf` sees it as text rather than not at all.
 - **A caption is not numbered.** Word has no field that numbers a figure, so
   the number is in the caption, where a reader can see it and an author can
   change it.
-- **A footnote's body is text, never Markdown**, and the mark needs a space in
+- **A footnote's body is inline Markdown**, and the mark needs a space in
   front of it — `plan :footnote[The figure excludes two hires.]`, not
   `plan:footnote[…]`. A mark on a line of its own is a paragraph holding a
   mark, not an annotation of the sentence above it.

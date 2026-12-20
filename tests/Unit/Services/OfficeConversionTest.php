@@ -147,19 +147,13 @@ it('reads a word written in a named style back as the word', function () {
     expect($markdown)->toBe('Resilience **Bakery** is open.');
 });
 
-it('writes a label holding markdown out as its own source text', function () {
+it('renders inline markdown inside a word style label', function () {
     $conversion = new OfficeConversion(new FakeMediaLibrary());
 
-    $markdown = $conversion->officeToMarkdown(
-        $conversion->markdownToDocx("---\ntheme: corporate\n---\n\nA :brand[**Bakery**] here.\n"),
-    );
+    $docx = $conversion->markdownToDocx("---\ntheme: corporate\n---\n\nA :brand[**Bakery**] here.\n");
 
-    // A label is plain text, so a complete Markdown construct in one is not
-    // honoured: the form is drawn as its own source text rather than dropped,
-    // and the reader escapes the brackets of a form it finds as text.
-    expect(officeText($conversion->markdownToDocx("---\ntheme: corporate\n---\n\nA :brand[**Bakery**] here.\n"), 'docx'))
-        ->toContain(':brand[**Bakery**]')
-        ->and($markdown)->toContain(':brand\[\*\*Bakery\*\*\]');
+    expect($conversion->officeToMarkdown($docx))->toContain('**Bakery**')
+        ->and(officeText($docx, 'docx'))->not->toContain(':brand[');
 });
 
 it('refuses a highlight in a word written in a style', function () {
@@ -181,23 +175,20 @@ it('refuses a highlight in a word written in a style', function () {
         ->and($caught->getMessage())->toContain('highlight');
 });
 
-it('refuses a markdown construct in the label of a word written in a style', function () {
+it('renders inline markdown inside a slide style label', function () {
     $conversion = new OfficeConversion(new FakeMediaLibrary());
 
-    $caught = null;
+    $pptx = $conversion->markdownToPresentation(
+        "---\ntheme: corporate-dark\n---\n\n# Report\n\nA :brand[**Bakery**] here.\n",
+    );
 
-    try {
-        $conversion->markdownToPresentation(
-            "---\ntheme: corporate-dark\n---\n\nA :brand[**Bakery**] here.\n",
-        );
-    } catch (OfficeDocumentException $e) {
-        $caught = $e;
-    }
+    $slide = new DOMDocument();
+    $slide->loadXML(DocxFixtures::partOf($pptx, 'ppt/slides/slide1.xml'));
+    $xpath = new DOMXPath($slide);
+    $xpath->registerNamespace('a', 'http://schemas.openxmlformats.org/drawingml/2006/main');
 
-    // A deck that renders this shows something the author did not write, so
-    // the render stops and says the two ways out.
-    expect($caught)->toBeInstanceOf(OfficeDocumentException::class)
-        ->and($caught->getMessage())->toContain('plain text');
+    expect($slide->textContent)->not->toContain(':brand[')
+        ->and($xpath->evaluate('boolean(//a:r[a:rPr/@b="1" and a:t="Bakery"])'))->toBeTrue();
 });
 
 /**

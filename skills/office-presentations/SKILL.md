@@ -280,12 +280,10 @@ rather than accepted and quietly dropped — in a deck and in a theme's
 `textStyles:` section alike. The Word half does draw a highlight; this one
 does not.
 
-A label is plain text, and **a label holding Markdown is refused** — a deck
-that renders `:brand[**Bakery**]` shows something the author did not write, so
-the render fails with a message naming the two ways out: give the style the
-weight in the theme's `textStyles:` section, or write the emphasis in the
-paragraph around it. A bare `*` or `_` is a character and not an intent, so
-`2 * 3` and `snake_case` are drawn as they are.
+A label is inline Markdown. `:brand[**Bakery**]` draws “Bakery” in the
+brand style and in bold. A bare `*` or `_` is ordinary text, as in
+`2 * 3` and `snake_case`. With commonmark-generic-directives 0.5, inline
+directives require brackets, so `:D` stays in the text.
 
 A name the theme does not define is **refused**, with a message naming the
 alternative — write it in the theme's `textStyles:` section, or write the word

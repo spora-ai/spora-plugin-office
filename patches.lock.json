@@ -1,12 +1,12 @@
 {
-    "_hash": "902173642bfeebec082ad28bae571ed2fb51d567592546209875efc1807a9c36",
+    "_hash": "3eb21619474f8f68232d214b74c11511be300d4f2b74114257e3fc6e32613a37",
     "patches": {
         "phpoffice/phppresentation": [
             {
                 "package": "phpoffice/phppresentation",
-                "description": "PHPPresentation 1.2.0 brought up to upstream's master, with the fixes that give a picture the path, the bytes and the name it was read from, that find the folder of a part of a package with the slashes of the package, that write a chart series in the order the schema names it, that write the data points of a series and the fill of the series itself, and that give a category axis a tick label skip of its own, and that write a gradient of more than two stops and a background painted with a gradient",
-                "url": "https://raw.githubusercontent.com/markdown-office/PHPPresentation/c6de3987c9019a1d60876b4aa1964f15e1abc132/patches/phpoffice-phppresentation-1.2.0-to-master.patch",
-                "sha256": "bb422f73ad2211948835cf9c5f1aed7ec993c3e4595d6e11bd9836e2f9a5f8d5",
+                "description": "PHPPresentation 1.2.0 brought up to upstream's master, with the fixes that give a picture the path, the bytes and the name it was read from, that find the folder of a part of a package with the slashes of the package, that write a chart series in the order the schema names it, that write the data points of a series and the fill of the series itself, and that give a category axis a tick label skip of its own, and that write a gradient of more than two stops and a background painted with a gradient, and that give a picture the geometry it is drawn in",
+                "url": "https://raw.githubusercontent.com/markdown-office/PHPPresentation/93ccb5683674a3c6d6d63a141897f64330be2211/patches/phpoffice-phppresentation-1.2.0-to-master.patch",
+                "sha256": "200e274eba003f6c1e69d6cc4f52a133c6359d710b85b236f45932751fd2a53a",
                 "depth": 1,
                 "extra": {
                     "provenance": "dependency:phpoffice/phppresentation"

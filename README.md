@@ -6,6 +6,11 @@ and PowerPoint (`.pptx`). Backed by
 and [`markdown-office/markdown-presentation`](https://github.com/markdown-office/markdown-presentation),
 and the media-archive producer / refiner registries in `spora-core`.
 
+The 0.4 series uses Markdown Word and Markdown Presentation 0.6. Both accept
+inline Markdown in style labels such as `:brand[**Bakery**]`. When upgrading,
+[refresh the host’s patch lock](#the-host-has-to-allow-cweaganscomposer-patches)
+to apply the updated PHPPresentation patch.
+
 The plugin ships **no LLM tool, no routes and no admin app**. It contributes
 five registrations to core's Media Archive and two skills, so the existing
 `media` tool gains Office documents in both directions:
@@ -524,7 +529,7 @@ the key itself.
 
 ## Publishing
 
-1. `git tag v0.3.0 && git push --tags`.
+1. Tag the tested commit and push that tag, for example `git tag -a v0.4.0 -m "Office 0.4.0" && git push origin v0.4.0`.
 2. Configure Packagist to auto-pull from the GitHub repository.
 
 The runtime reads the version from the git tag via

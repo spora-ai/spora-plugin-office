@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c264bb1ce505c79e071eea17e869a468",
+    "content-hash": "91c3d1adec6d5541f5d684365b910a34",
     "packages": [
         {
             "name": "brick/math",
@@ -1949,16 +1949,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.7",
+            "version": "2.10.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "8eb53e906fd60c67038d22f1f1cab420ed58b8be"
+                "reference": "6834fd5fd833f721fdfe2786b91a06516a47acd9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/8eb53e906fd60c67038d22f1f1cab420ed58b8be",
-                "reference": "8eb53e906fd60c67038d22f1f1cab420ed58b8be",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6834fd5fd833f721fdfe2786b91a06516a47acd9",
+                "reference": "6834fd5fd833f721fdfe2786b91a06516a47acd9",
                 "shasum": ""
             },
             "require": {
@@ -2046,13 +2046,9 @@
                 {
                     "url": "https://github.com/colinodell",
                     "type": "github"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/league/commonmark",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-10-31T13:35:37+00:00"
+            "time": "2026-12-18T04:09:16+00:00"
         },
         {
             "name": "league/config",
@@ -2413,24 +2409,24 @@
         },
         {
             "name": "markdown-office/commonmark-generic-directives",
-            "version": "v0.3.1",
+            "version": "v0.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/markdown-office/commonmark-generic-directives.git",
-                "reference": "ffcda3df4f06a3b8d03712c2756367575236377d"
+                "reference": "d152b58d52817bb6df01023f37772509db88fb2b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/markdown-office/commonmark-generic-directives/zipball/ffcda3df4f06a3b8d03712c2756367575236377d",
-                "reference": "ffcda3df4f06a3b8d03712c2756367575236377d",
+                "url": "https://api.github.com/repos/markdown-office/commonmark-generic-directives/zipball/d152b58d52817bb6df01023f37772509db88fb2b",
+                "reference": "d152b58d52817bb6df01023f37772509db88fb2b",
                 "shasum": ""
             },
             "require": {
-                "league/commonmark": "^2.10",
+                "league/commonmark": "^2.10.15",
                 "php": "^8.2"
             },
             "require-dev": {
-                "pestphp/pest": "^3.0 || ^4.0 || ^5.0"
+                "pestphp/pest": "^3.8.7 || ^4.7.8 || ^5.4.0"
             },
             "type": "library",
             "autoload": {
@@ -2461,22 +2457,22 @@
             ],
             "support": {
                 "issues": "https://github.com/markdown-office/commonmark-generic-directives/issues",
-                "source": "https://github.com/markdown-office/commonmark-generic-directives/tree/v0.3.1"
+                "source": "https://github.com/markdown-office/commonmark-generic-directives/tree/v0.5.0"
             },
-            "time": "2026-10-30T11:00:29+00:00"
+            "time": "2026-12-19T20:29:54+00:00"
         },
         {
             "name": "markdown-office/markdown-presentation",
-            "version": "v0.4.0",
+            "version": "v0.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/markdown-office/markdown-presentation.git",
-                "reference": "eb0544ebb567c9110a4877ac44df8b47d6fd60b2"
+                "reference": "cde1080defb40333aa90c73c7d9573b1e978c13f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/markdown-office/markdown-presentation/zipball/eb0544ebb567c9110a4877ac44df8b47d6fd60b2",
-                "reference": "eb0544ebb567c9110a4877ac44df8b47d6fd60b2",
+                "url": "https://api.github.com/repos/markdown-office/markdown-presentation/zipball/cde1080defb40333aa90c73c7d9573b1e978c13f",
+                "reference": "cde1080defb40333aa90c73c7d9573b1e978c13f",
                 "shasum": ""
             },
             "require": {
@@ -2484,15 +2480,15 @@
                 "ext-dom": "*",
                 "ext-gd": "*",
                 "ext-zip": "*",
-                "league/commonmark": "^2.10",
-                "markdown-office/commonmark-generic-directives": "^0.3.0",
+                "league/commonmark": "^2.10.15",
+                "markdown-office/commonmark-generic-directives": "^0.4.0 || ^0.5.0",
                 "php": "^8.2",
                 "phpoffice/phppresentation": "~1.2.0",
-                "symfony/yaml": "^7.2 || ^8.0"
+                "symfony/yaml": "^7.4.27 || ^8.2.2"
             },
             "require-dev": {
                 "ext-simplexml": "*",
-                "pestphp/pest": "^3.0 || ^4.0 || ^5.0"
+                "pestphp/pest": "^3.8.7 || ^4.7.8 || ^5.4.0"
             },
             "suggest": {
                 "ext-imagick": "Embeds SVG. PowerPoint holds a vector only beside a raster of it, so something has to draw the raster; without this an SVG raises rather than going in as a picture no reader can show."
@@ -2502,9 +2498,9 @@
                 "patches": {
                     "phpoffice/phppresentation": [
                         {
-                            "url": "https://raw.githubusercontent.com/markdown-office/PHPPresentation/c6de3987c9019a1d60876b4aa1964f15e1abc132/patches/phpoffice-phppresentation-1.2.0-to-master.patch",
-                            "sha256": "bb422f73ad2211948835cf9c5f1aed7ec993c3e4595d6e11bd9836e2f9a5f8d5",
-                            "description": "PHPPresentation 1.2.0 brought up to upstream's master, with the fixes that give a picture the path, the bytes and the name it was read from, that find the folder of a part of a package with the slashes of the package, that write a chart series in the order the schema names it, that write the data points of a series and the fill of the series itself, and that give a category axis a tick label skip of its own, and that write a gradient of more than two stops and a background painted with a gradient"
+                            "url": "https://raw.githubusercontent.com/markdown-office/PHPPresentation/93ccb5683674a3c6d6d63a141897f64330be2211/patches/phpoffice-phppresentation-1.2.0-to-master.patch",
+                            "sha256": "200e274eba003f6c1e69d6cc4f52a133c6359d710b85b236f45932751fd2a53a",
+                            "description": "PHPPresentation 1.2.0 brought up to upstream's master, with the fixes that give a picture the path, the bytes and the name it was read from, that find the folder of a part of a package with the slashes of the package, that write a chart series in the order the schema names it, that write the data points of a series and the fill of the series itself, and that give a category axis a tick label skip of its own, and that write a gradient of more than two stops and a background painted with a gradient, and that give a picture the geometry it is drawn in"
                         }
                     ]
                 }
@@ -2538,22 +2534,22 @@
             ],
             "support": {
                 "issues": "https://github.com/markdown-office/markdown-presentation/issues",
-                "source": "https://github.com/markdown-office/markdown-presentation/tree/v0.4.0"
+                "source": "https://github.com/markdown-office/markdown-presentation/tree/v0.6.0"
             },
-            "time": "2026-11-04T21:28:21+00:00"
+            "time": "2026-12-19T21:52:13+00:00"
         },
         {
             "name": "markdown-office/markdown-word",
-            "version": "v0.4.0",
+            "version": "v0.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/markdown-office/markdown-word.git",
-                "reference": "020c1f59d557200421a1119aad99145eef78a204"
+                "reference": "5810312c862aff898447f3a50350d9f2688aba07"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/markdown-office/markdown-word/zipball/020c1f59d557200421a1119aad99145eef78a204",
-                "reference": "020c1f59d557200421a1119aad99145eef78a204",
+                "url": "https://api.github.com/repos/markdown-office/markdown-word/zipball/5810312c862aff898447f3a50350d9f2688aba07",
+                "reference": "5810312c862aff898447f3a50350d9f2688aba07",
                 "shasum": ""
             },
             "require": {
@@ -2562,14 +2558,14 @@
                 "ext-gd": "*",
                 "ext-mbstring": "*",
                 "ext-zip": "*",
-                "league/commonmark": "^2.10",
-                "markdown-office/commonmark-generic-directives": "^0.3.0",
+                "league/commonmark": "^2.10.15",
+                "markdown-office/commonmark-generic-directives": "^0.4.0 || ^0.5.0",
                 "php": "^8.2",
                 "phpoffice/phpword": "~1.4.0",
                 "symfony/yaml": "^7.4 || ^8.1"
             },
             "require-dev": {
-                "pestphp/pest": "^5.0"
+                "pestphp/pest": "^5.4.0"
             },
             "suggest": {
                 "ext-imagick": "Embeds SVG as a vector. Word holds an SVG only beside a raster of it, so something has to draw the raster; without this an SVG raises instead of going in."
@@ -2615,9 +2611,9 @@
             ],
             "support": {
                 "issues": "https://github.com/markdown-office/markdown-word/issues",
-                "source": "https://github.com/markdown-office/markdown-word/tree/v0.4.0"
+                "source": "https://github.com/markdown-office/markdown-word/tree/v0.6.0"
             },
-            "time": "2026-11-04T21:28:30+00:00"
+            "time": "2026-12-19T21:56:42+00:00"
         },
         {
             "name": "monolog/monolog",
@@ -4249,28 +4245,28 @@
         },
         {
             "name": "symfony/console",
-            "version": "v8.1.11",
+            "version": "v8.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/console.git",
-                "reference": "5a315b092b81f3e920e9daea1a2ae4c66ed298b9"
+                "reference": "a4d1531da6c392a76233dc52f6e3ab610f6dae20"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/console/zipball/5a315b092b81f3e920e9daea1a2ae4c66ed298b9",
-                "reference": "5a315b092b81f3e920e9daea1a2ae4c66ed298b9",
+                "url": "https://api.github.com/repos/symfony/console/zipball/a4d1531da6c392a76233dc52f6e3ab610f6dae20",
+                "reference": "a4d1531da6c392a76233dc52f6e3ab610f6dae20",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.1",
                 "symfony/deprecation-contracts": "^2.5|^3",
                 "symfony/polyfill-mbstring": "^1.0",
-                "symfony/polyfill-php85": "^1.32",
+                "symfony/polyfill-php85": "^1.33",
                 "symfony/service-contracts": "^2.5|^3",
                 "symfony/string": "^7.4.6|^8.0.6"
             },
             "conflict": {
-                "symfony/dependency-injection": "<8.1",
+                "symfony/dependency-injection": "<8.2",
                 "symfony/event-dispatcher": "<8.1"
             },
             "provide": {
@@ -4279,7 +4275,7 @@
             "require-dev": {
                 "psr/log": "^1|^2|^3",
                 "symfony/config": "^7.4|^8.0",
-                "symfony/dependency-injection": "^8.1",
+                "symfony/dependency-injection": "^8.2",
                 "symfony/event-dispatcher": "^8.1",
                 "symfony/filesystem": "^7.4|^8.0",
                 "symfony/http-foundation": "^7.4|^8.0",
@@ -4325,7 +4321,7 @@
                 "terminal"
             ],
             "support": {
-                "source": "https://github.com/symfony/console/tree/v8.1.11"
+                "source": "https://github.com/symfony/console/tree/v8.2.2"
             },
             "funding": [
                 {
@@ -4345,7 +4341,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-04T07:07:11+00:00"
+            "time": "2026-12-15T14:03:18+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -6326,16 +6322,16 @@
         },
         {
             "name": "symfony/yaml",
-            "version": "v8.1.11",
+            "version": "v8.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/yaml.git",
-                "reference": "e8266f55160f674f290a5f567cb55e11e21f921b"
+                "reference": "0125834befd5ec35e087c7b4df9d4181a4837149"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/yaml/zipball/e8266f55160f674f290a5f567cb55e11e21f921b",
-                "reference": "e8266f55160f674f290a5f567cb55e11e21f921b",
+                "url": "https://api.github.com/repos/symfony/yaml/zipball/0125834befd5ec35e087c7b4df9d4181a4837149",
+                "reference": "0125834befd5ec35e087c7b4df9d4181a4837149",
                 "shasum": ""
             },
             "require": {
@@ -6343,10 +6339,11 @@
                 "symfony/polyfill-ctype": "^1.8"
             },
             "conflict": {
-                "symfony/console": "<7.4"
+                "symfony/console": "<8.2"
             },
             "require-dev": {
-                "symfony/console": "^7.4|^8.0",
+                "opis/json-schema": "^2.6",
+                "symfony/console": "^8.2",
                 "yaml/yaml-test-suite": "*"
             },
             "bin": [
@@ -6378,7 +6375,7 @@
             "description": "Loads and dumps YAML files",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/yaml/tree/v8.1.11"
+                "source": "https://github.com/symfony/yaml/tree/v8.2.2"
             },
             "funding": [
                 {
@@ -6398,7 +6395,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-04T08:39:20+00:00"
+            "time": "2026-12-16T07:52:44+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
